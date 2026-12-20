@@ -18,7 +18,7 @@ An interactive app for learning German at CEFR level A1. It runs entirely in the
 ## How it's built
 
 - One self-contained `index.html`: plain HTML, CSS and JavaScript, with no framework or dependencies.
-- Speech uses the browser's built-in Web Speech API (`speechSynthesis`), so it works offline once the page is loaded.
+- Speech uses the browser's built-in Web Speech API (`speechSynthesis`), so there are no audio files or API keys.
 - Hosted on GitHub Pages straight from the `main` branch.
 
 ## License
